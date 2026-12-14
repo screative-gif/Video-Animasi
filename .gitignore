@@ -1,0 +1,18 @@
+# Hasil per chat / per proyek tidak disimpan di repo
+projects/
+
+# Kit maskot & hasil render (besar)
+maskot_kit*/
+maskot_kit*.zip
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*-layered.svg
+
+# Sistem
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
